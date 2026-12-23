@@ -40,7 +40,7 @@ function articlePath(article) {
 
 function articleImage(url, width, height) {
   return url
-    ? url.replace("/upload/", `/upload/w_${width},h_${height},c_fill,q_auto,f_auto/")`)
+    ? url.replace("/upload/", `/upload/w_${width},h_${height},c_fill,q_auto,f_auto/`)
     : "";
 }
 
