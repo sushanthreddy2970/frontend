@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/articles/index.html",
+      "destination": "/articles.html",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/articles/:slug",

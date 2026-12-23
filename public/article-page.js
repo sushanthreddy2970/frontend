@@ -53,7 +53,7 @@ function showError(message) {
     <section class="article-not-found">
       <p class="article-kicker">THE LOOP</p>
       <h1>${message}</h1>
-      <a class="article-back" href="articles.html">Back to articles</a>
+      <a class="article-back" href="/articles.html">Back to articles</a>
     </section>`;
 }
 
@@ -68,7 +68,7 @@ function renderArticle(article) {
   page.innerHTML = `
     <article class="publication-article">
       <header class="article-header">
-        <a class="article-back" href="articles.html">← All articles</a>
+        <a class="article-back" href="/articles.html">← All articles</a>
         <p class="article-kicker">${category}</p>
         <h1></h1>
         <div class="article-byline">
@@ -81,7 +81,7 @@ function renderArticle(article) {
       <section class="article-body"></section>
       <footer class="article-footer">
         <p>Thanks for reading THE LOOP.</p>
-        <a class="article-back" href="articles.html">Explore more stories</a>
+        <a class="article-back" href="/articles.html">Explore more stories</a>
       </footer>
     </article>`;
 
