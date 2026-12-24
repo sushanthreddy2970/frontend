@@ -59,23 +59,24 @@ body.dark .navbar {
   font-weight: bold;
 }
 
-.nav-links a:hover {
-  opacity: 0.7;
-}
-
-.article-page .nav-links {
+.navbar .nav-links {
   display: flex;
   align-items: center;
   gap: 20px;
 }
 
-.article-page .nav-links a {
+.navbar .nav-links a {
   margin-left: 0;
 }
 
-.article-page #themeToggle {
+.navbar #themeToggle {
   position: static;
+  flex: 0 0 auto;
   font-size: 26px;
+}
+
+.nav-links a:hover {
+  opacity: 0.7;
 }
 
 /* Mobile navbar fix */
@@ -93,16 +94,14 @@ body.dark .navbar {
     font-size: 0.9rem;
   }
 
-  .navbar-links a {
-    padding: 0.3rem 0;
-  }
-
-  .article-page .nav-links {
+  .navbar .nav-links {
+    flex-wrap: wrap;
+    justify-content: flex-end;
     gap: 4px 10px;
   }
 
-  .article-page #themeToggle {
-    font-size: 22px;
+  .navbar-links a {
+    padding: 0.3rem 0;
   }
 }
 

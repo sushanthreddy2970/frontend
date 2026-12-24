@@ -196,7 +196,10 @@ const toggle = document.getElementById("themeToggle");
 function restoreTheme() {
   if (localStorage.getItem("loop-theme") === "dark") {
     document.body.classList.add("dark");
-    if (toggle) toggle.textContent = "☀️";
+    if (toggle) {
+      toggle.textContent = "☀️";
+      toggle.setAttribute("aria-pressed", "true");
+    }
   }
 }
 if (toggle) {
@@ -204,6 +207,7 @@ if (toggle) {
     document.body.classList.toggle("dark");
     const isDark = document.body.classList.contains("dark");
     toggle.textContent = isDark ? "☀️" : "🌙";
+    toggle.setAttribute("aria-pressed", String(isDark));
     localStorage.setItem("loop-theme", isDark ? "dark" : "light");
   });
 }
