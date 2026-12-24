@@ -63,6 +63,21 @@ body.dark .navbar {
   opacity: 0.7;
 }
 
+.article-page .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.article-page .nav-links a {
+  margin-left: 0;
+}
+
+.article-page #themeToggle {
+  position: static;
+  font-size: 26px;
+}
+
 /* Mobile navbar fix */
 @media (max-width: 600px) {
   .navbar {
@@ -80,6 +95,14 @@ body.dark .navbar {
 
   .navbar-links a {
     padding: 0.3rem 0;
+  }
+
+  .article-page .nav-links {
+    gap: 4px 10px;
+  }
+
+  .article-page #themeToggle {
+    font-size: 22px;
   }
 }
 

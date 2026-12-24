@@ -4,6 +4,20 @@ const API =
     : "https://loop-backend-1fb0.onrender.com";
 
 const page = document.getElementById("articlePage");
+const themeToggle = document.getElementById("themeToggle");
+
+function setTheme(isDark) {
+  document.body.classList.toggle("dark", isDark);
+  themeToggle.textContent = isDark ? "☀️" : "🌙";
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+}
+
+setTheme(localStorage.getItem("loop-theme") === "dark");
+themeToggle.addEventListener("click", () => {
+  const isDark = !document.body.classList.contains("dark");
+  setTheme(isDark);
+  localStorage.setItem("loop-theme", isDark ? "dark" : "light");
+});
 
 function articleIdentifier() {
   const params = new URLSearchParams(location.search);
